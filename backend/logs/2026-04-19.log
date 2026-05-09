@@ -1,0 +1,21 @@
+2026-04-19 23:24:33 - drug_repurposing.websocket - INFO - websocket.py:51 - WebSocket ConnectionManager initialized
+2026-04-19 23:24:34 - drug_repurposing.conversations - INFO - conversation_manager.py:22 - Conversation manager initialized: data\conversations
+2026-04-19 23:24:34 - drug_repurposing.cache - INFO - cache_manager.py:30 - Cache manager initialized: data\cache
+2026-04-19 23:24:34 - drug_repurposing.cache - INFO - cache_manager.py:31 - Cache TTL: 604800 seconds (7.0 days)
+2026-04-19 23:24:34 - drug_repurposing.cache - INFO - cache_manager.py:30 - Cache manager initialized: data\cache
+2026-04-19 23:24:34 - drug_repurposing.cache - INFO - cache_manager.py:31 - Cache TTL: 604800 seconds (7.0 days)
+2026-04-19 23:24:34 - drug_repurposing.conversations - INFO - conversation_manager.py:22 - Conversation manager initialized: data\conversations
+2026-04-19 23:24:34 - drug_repurposing.archive - INFO - report_archive_manager.py:29 - Report archive initialized: data\reports
+2026-04-19 23:24:34 - drug_repurposing.archive - INFO - report_archive_manager.py:29 - Report archive initialized: data\reports
+2026-04-19 23:24:34 - drug_repurposing.archive - INFO - report_archive_manager.py:29 - Report archive initialized: data\reports
+2026-04-19 23:24:34 - drug_repurposing.cache - INFO - cache_manager.py:30 - Cache manager initialized: data\cache
+2026-04-19 23:24:34 - drug_repurposing.cache - INFO - cache_manager.py:31 - Cache TTL: 604800 seconds (7.0 days)
+2026-04-19 23:25:32 - drug_repurposing.websocket - INFO - websocket.py:63 - WebSocket connected: b8f632e4-a6ce-4f16-b1b3-0dc75428b3ce
+2026-04-19 23:25:35 - drug_repurposing.websocket - INFO - websocket.py:82 - WebSocket disconnected: b8f632e4-a6ce-4f16-b1b3-0dc75428b3ce
+2026-04-19 23:25:35 - drug_repurposing.websocket - INFO - websocket.py:220 - Client disconnected: b8f632e4-a6ce-4f16-b1b3-0dc75428b3ce
+2026-04-19 23:25:39 - drug_repurposing.websocket - INFO - websocket.py:63 - WebSocket connected: b8f632e4-a6ce-4f16-b1b3-0dc75428b3ce
+2026-04-19 23:26:43 - drug_repurposing.websocket - INFO - websocket.py:63 - WebSocket connected: bef134c8-dc31-441d-b4db-a1942b071b91
+2026-04-19 23:26:53 - drug_repurposing.websocket - INFO - websocket.py:82 - WebSocket disconnected: b8f632e4-a6ce-4f16-b1b3-0dc75428b3ce
+2026-04-19 23:26:53 - drug_repurposing.websocket - INFO - websocket.py:220 - Client disconnected: b8f632e4-a6ce-4f16-b1b3-0dc75428b3ce
+2026-04-19 23:26:53 - drug_repurposing.websocket - INFO - websocket.py:82 - WebSocket disconnected: bef134c8-dc31-441d-b4db-a1942b071b91
+2026-04-19 23:26:53 - drug_repurposing.websocket - INFO - websocket.py:220 - Client disconnected: bef134c8-dc31-441d-b4db-a1942b071b91

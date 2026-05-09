@@ -1,0 +1,33 @@
+{
+  "conversation_id": "f75b8e3f-21c5-476c-8129-e89c2b97496a",
+  "created_at": "2026-03-29T23:16:45.011918",
+  "updated_at": "2026-03-29T23:16:45.035169",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Show me EXIM trade data for Paracetamol in India",
+      "timestamp": "2026-03-29T23:16:45.011918",
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the data provided by the EXIM Trade Agent, there is no available EXIM trade data for Paracetamol in India. The agent reports a global trade volume of 0 MT and a value of $0, with a 5-Year CAGR of 0%. This indicates that there is no significant trade data available for this molecule.\n\nThe agent notes that the data coverage includes major generic APIs, but unfortunately, Paracetamol is not included in this coverage. As a result, we cannot provide any specific insights or trends related to the EXIM trade of Paracetamol in India.\n\nThe lack of data suggests that Paracetamol may not be a significant player in India's EXIM trade, or it may be traded under a different name or classification. However, without further information, it is difficult to draw any concrete conclusions.\n\nGiven the limited data, it may be helpful to explore alternative sources or query the agent for more specific information. For example, we could ask about the trade data for other pharmaceutical APIs in India or inquire about the possibility of obtaining more detailed data on Paracetamol trade.",
+      "timestamp": "2026-03-29T23:16:45.035169",
+      "metadata": {
+        "intent": "exim_data"
+      },
+      "suggestions": [
+        "What are the top pharmaceutical APIs traded in India, and what are their corresponding EXIM trade volumes and values?",
+        "Is it possible to obtain more detailed data on Paracetamol trade in India, such as data from specific ports or regions?",
+        "How do the EXIM trade trends for other countries compare to India, and are there any opportunities for growth or expansion in the pharmaceutical API trade?"
+      ],
+      "agent_activities": [
+        {
+          "agent_name": "EXIM Trade Agent",
+          "status": "done",
+          "message": "Complete"
+        }
+      ]
+    }
+  ]
+}
